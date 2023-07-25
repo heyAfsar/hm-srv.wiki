@@ -1,4 +1,7 @@
 Day 1
+* Create Persona
 * DB Design
-  * ER Diagram 
+  * Create tables
+  * ER Diagram
+
 
